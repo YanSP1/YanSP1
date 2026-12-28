@@ -21,6 +21,14 @@ Sou graduado em Gestão da Tecnologia da Informação e pós-graduado em Engenha
 
 [Observability Stack](https://github.com/YanSP1/observability-stack) — laboratório local com Docker Compose, Prometheus e Grafana para investigar a queda de um serviço pela métrica `up`.
 
+## Infraestrutura e aplicações
+
+- [Network Manager](https://github.com/YanSP1/network-manager) — Cadastre dispositivos fictícios, simule falhas e exporte o inventário filtrado. [Demonstração](https://yansp1.github.io/network.html)
+- [Cloud Infrastructure](https://github.com/YanSP1/cloud-infrastructure-iac) — Veja como distribuir duas sub-redes privadas em zonas diferentes e testar o plano com um provedor simulado.
+- [CI/CD Pipeline](https://github.com/YanSP1/devops-cicd-pipeline) — Explore um deploy temporário com verificação HTTP e simulação de rollback após erro 503.
+- [Kubernetes Production Lab](https://github.com/YanSP1/kubernetes-production-lab) — Acompanhe uma atualização gradual de uma API e o retorno à versão anterior em um cluster local.
+- [Financial Intelligence](https://github.com/YanSP1/financial-intelligence-platform) — Compare aportes e juros em dois cenários e visualize o efeito da inflação. [Demonstração](https://yansp1.github.io/finance.html)
+
 ## Projetos de desenvolvimento
 
 - [Calculadora](https://github.com/YanSP1/Calculadora) — lógica e interface em Python.
@@ -30,3 +38,4 @@ Sou graduado em Gestão da Tecnologia da Informação e pós-graduado em Engenha
 ## In English
 
 I support internet service providers across Latin America, troubleshooting Linux infrastructure, containerized applications and network connectivity. My focus is on observability, automation and service reliability.
+
